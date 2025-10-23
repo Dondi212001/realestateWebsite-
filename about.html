@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About - Marci Metzger | Sandlers Real Estate</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="container">
+        <a href="index.html" class="logo">
+          <div class="logo-text">SANDLERS</div>
+          <div class="logo-subtext">Homes</div>
+        </a>
+
+        <nav class="navbar" id="navbar">
+          <ul class="navbar-list">
+            <li><a href="index.html" class="navbar-link">Home</a></li>
+            <li><a href="contacts.html" class="navbar-link">Contacts</a></li>
+            <li><a href="sell.html" class="navbar-link">Sell</a></li>
+            <li><a href="about.html" class="navbar-link active">About</a></li>
+          </ul>
+
+          <div class="navbar-wrapper">
+            <a href="#" class="btn-link-medium">Login</a>
+            <a href="#" class="btn btn-fill">Get Started</a>
+          </div>
+        </nav>
+
+        <button class="nav-toggle-btn" id="navToggler">
+          <span class="material-symbols-rounded open">menu</span>
+          <span class="material-symbols-rounded close">close</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Add this right after the opening body tag -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Video Section -->
+    <div class="video-section">
+      <div class="container">
+        <h2 class="video-title">Welcome to Our Community</h2>
+        <div class="video-container">
+          <video
+            id="welcomeVideo"
+            width="100%"
+            height="auto"
+            controls
+            preload="metadata"
+            playsinline
+          >
+            <source src="assets/videos/welcome-video.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="video-description">
+          <p>
+            Take a virtual tour of our beautiful community and discover what
+            makes Pahrump a special place to call home.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <main class="about-page">
+      <div class="container">
+        <h1 class="page-title">ABOUT</h1>
+
+        <div class="team-grid">
+          <!-- Marci Metzger Profile -->
+          <div class="agent-profile">
+            <div class="agent-image">
+              <img src="assets/images/team/agent-2.jpg" alt="Marci J Metzger" />
+            </div>
+            <div class="agent-info">
+              <h2 class="agent-name">Marci J Metzger</h2>
+              <p class="agent-title">REALTOR for Nearly Three Decades</p>
+              <div class="agent-bio">
+                <p>
+                  Marci was a REALTOR, then licensed Broker in Washington State.
+                  Now, she is enjoying the sunshine, and helping clients in
+                  Southern Nevada. Having helped buyers and sellers in many
+                  markets since 1995, she is a wealth of knowledge.
+                </p>
+              </div>
+              <div class="agent-quote">
+                <h3>In Her Words</h3>
+                <blockquote>
+                  <p>
+                    "I love that small-town feeling that our community offers.
+                    Spectacular golf courses, parks, pool, and easy access to
+                    Las Vegas make Pahrump a great place to call home. Working
+                    or retired, fast paced or looking to relax... there's a
+                    place for you here!"
+                  </p>
+                  <p>
+                    "I enjoy living in the Mountain Falls community and will
+                    strive to find you a home that will suit you just as this
+                    community does me."
+                  </p>
+                </blockquote>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sara Johnson Profile -->
+          <div class="agent-profile">
+            <div class="agent-image">
+              <img src="assets/images/team/agent-1.jpg" alt="Sara Johnson" />
+            </div>
+            <div class="agent-info">
+              <h2 class="agent-name">Sara Johnson</h2>
+              <p class="agent-title">Senior Real Estate Agent</p>
+              <div class="agent-bio">
+                <p>
+                  With over a decade of experience in real estate, Sara
+                  specializes in luxury properties and first-time homebuyers.
+                  Her dedication to client satisfaction and extensive market
+                  knowledge make her an invaluable asset to our team.
+                </p>
+              </div>
+              <div class="agent-quote">
+                <h3>In Her Words</h3>
+                <blockquote>
+                  <p>
+                    "Real estate is not just about properties, it's about
+                    helping people find their perfect place in the world. Every
+                    client's dream home is unique, and I'm here to help make
+                    that dream a reality."
+                  </p>
+                </blockquote>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="about-footer">
+          <div class="social-links">
+            <a href="#" class="social-link">Facebook</a>
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">LinkedIn</a>
+            <a href="#" class="social-link">Zillow</a>
+          </div>
+          <p class="copyright">
+            COPYRIGHT © 2025 Sandlers Real Estate - ALL RIGHTS RESERVED
+          </p>
+        </footer>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

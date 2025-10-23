@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Sandlers Real Estate</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0"
+    />
+  </head>
+  <body>
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="container">
+        <a href="index.html" class="logo">
+          <div class="logo-text">SANDLERS</div>
+          <div class="logo-subtext">Homes</div>
+        </a>
+
+        <nav class="navbar" id="navbar">
+          <ul class="navbar-list">
+            <li><a href="index.html" class="navbar-link">Home</a></li>
+            <li>
+              <a href="contacts.html" class="navbar-link active">Contacts</a>
+            </li>
+            <li><a href="sell.html" class="navbar-link">Sell</a></li>
+            <li><a href="about.html" class="navbar-link">About</a></li>
+          </ul>
+
+          <div class="navbar-wrapper">
+            <a href="#" class="btn-link-medium">Login</a>
+            <a href="#" class="btn btn-fill">Get Started</a>
+          </div>
+        </nav>
+
+        <button class="nav-toggle-btn" id="navToggler">
+          <span class="material-symbols-rounded open">menu</span>
+          <span class="material-symbols-rounded close">close</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Contact Section -->
+    <main class="contact-page">
+      <div class="container">
+        <h1 class="page-title">CONTACT US</h1>
+
+        <div class="contact-content">
+          <div class="contact-info">
+            <h2>Get In Touch</h2>
+            <p class="contact-description">
+              Ready to find your dream home or sell your property? Our team of
+              experienced real estate professionals is here to help you every
+              step of the way.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <span class="material-symbols-rounded">location_on</span>
+                <div>
+                  <h3>Office Location</h3>
+                  <p>123 Real Estate Avenue<br />Pahrump, NV 89048</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="material-symbols-rounded">call</span>
+                <div>
+                  <h3>Phone Number</h3>
+                  <p>(555) 123-4567</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="material-symbols-rounded">mail</span>
+                <div>
+                  <h3>Email Address</h3>
+                  <p>info@sandlersrealestate.com</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="material-symbols-rounded">schedule</span>
+                <div>
+                  <h3>Office Hours</h3>
+                  <p>
+                    Monday - Friday: 9am - 6pm<br />Saturday: 10am - 4pm<br />Sunday:
+                    Closed
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <h3>Follow Us</h3>
+              <div class="social-icons">
+                <a href="#" class="social-link">Facebook</a>
+                <a href="#" class="social-link">Instagram</a>
+                <a href="#" class="social-link">LinkedIn</a>
+                <a href="#" class="social-link">Zillow</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-container">
+            <h2>Send Us a Message</h2>
+            <form class="contact-form" id="contactForm">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject" required>
+                  <option value="">Select a subject</option>
+                  <option value="buying">Buying a Property</option>
+                  <option value="selling">Selling a Property</option>
+                  <option value="renting">Renting a Property</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-fill">
+                <span>Send Message</span>
+                <span class="material-symbols-rounded">send</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Team Section -->
+        <div class="contact-team">
+          <h2>Our Team</h2>
+          <div class="team-grid">
+            <!-- Marci Metzger -->
+            <div class="team-member">
+              <div class="member-image">
+                <img
+                  src="assets/images/team/agent-2.jpg"
+                  alt="Marci J Metzger"
+                />
+              </div>
+              <div class="member-info">
+                <h3>Marci J Metzger</h3>
+                <p class="member-title">REALTOR for Nearly Three Decades</p>
+                <div class="member-contact">
+                  <p>
+                    <span class="material-symbols-rounded">call</span> (555)
+                    987-6543
+                  </p>
+                  <p>
+                    <span class="material-symbols-rounded">mail</span>
+                    Marci.Metzger@RealEstate.com
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sara Johnson -->
+            <div class="team-member">
+              <div class="member-image">
+                <img src="assets/images/team/agent-1.jpg" alt="Sara Johnson" />
+              </div>
+              <div class="member-info">
+                <h3>Sara Johnson</h3>
+                <p class="member-title">Senior Real Estate Agent</p>
+                <div class="member-contact">
+                  <p>
+                    <span class="material-symbols-rounded">call</span> (555)
+                    123-4567
+                  </p>
+                  <p>
+                    <span class="material-symbols-rounded">mail</span>
+                    sarah.j@sandlers.com
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map Section -->
+        <div class="contact-map">
+          <h2>Find Us</h2>
+          <div class="map-container">
+            <!-- Google Maps Embed for Pahrump, NV -->
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51771.09876543211!2d-116.00!3d36.2!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c92c4f9c4c4c4c%3A0x1234567890abcdef!2sPahrump%2C%20NV%2089048!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h3>SANDLERS</h3>
+            <p class="footer-text">
+              Premium real estate services helping you find, buy, sell, or rent
+              your perfect property.
+            </p>
+          </div>
+
+          <div class="footer-links">
+            <h4 class="footer-title">Quick Links</h4>
+            <ul class="footer-list">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="about.html" class="footer-link">About Us</a></li>
+              <li><a href="buy.html" class="footer-link">Properties</a></li>
+              <li>
+                <a href="sell.html" class="footer-link">Sell Your Home</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-links">
+            <h4 class="footer-title">Services</h4>
+            <ul class="footer-list">
+              <li><a href="#" class="footer-link">Buying</a></li>
+              <li><a href="#" class="footer-link">Selling</a></li>
+              <li><a href="#" class="footer-link">Renting</a></li>
+              <li><a href="#" class="footer-link">Property Valuation</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links">
+            <h4 class="footer-title">Contact</h4>
+            <ul class="footer-list">
+              <li>
+                <a href="#" class="footer-link">123 Real Estate Avenue</a>
+              </li>
+              <li><a href="#" class="footer-link">Pahrump, NV 89048</a></li>
+              <li><a href="#" class="footer-link">(555) 123-4567</a></li>
+              <li>
+                <a href="#" class="footer-link">info@sandlersrealestate.com</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Sandlers Real Estate. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      // Contact form submission
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          alert("Thank you for your message! We will get back to you soon.");
+          this.reset();
+        });
+    </script>
+  </body>
+</html>
